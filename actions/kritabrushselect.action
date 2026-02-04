@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="Scripts">
+    <Actions category="Scripts">
+        <text>Krita Brush Select</text>
+
+        <Action name="kritabrushselect_tag_1">
+            <icon></icon>
+            <text>Tag 1: Sketch</text>
+            <whatsThis>Select brush preset tag 1</whatsThis>
+            <toolTip>Tag 1: Sketch</toolTip>
+            <iconText>Tag 1</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_2">
+            <icon></icon>
+            <text>Tag 2: FX</text>
+            <whatsThis>Select brush preset tag 2</whatsThis>
+            <toolTip>Tag 2: FX</toolTip>
+            <iconText>Tag 2</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_3">
+            <icon></icon>
+            <text>Tag 3: ★ My Favorites</text>
+            <whatsThis>Select brush preset tag 3</whatsThis>
+            <toolTip>Tag 3: ★ My Favorites</toolTip>
+            <iconText>Tag 3</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_4">
+            <icon></icon>
+            <text>Tag 4: Textures</text>
+            <whatsThis>Select brush preset tag 4</whatsThis>
+            <toolTip>Tag 4: Textures</toolTip>
+            <iconText>Tag 4</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_5">
+            <icon></icon>
+            <text>Tag 5: Pixel Art</text>
+            <whatsThis>Select brush preset tag 5</whatsThis>
+            <toolTip>Tag 5: Pixel Art</toolTip>
+            <iconText>Tag 5</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_6">
+            <icon></icon>
+            <text>Tag 6: Erasers</text>
+            <whatsThis>Select brush preset tag 6</whatsThis>
+            <toolTip>Tag 6: Erasers</toolTip>
+            <iconText>Tag 6</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_7">
+            <icon></icon>
+            <text>Tag 7: Digital</text>
+            <whatsThis>Select brush preset tag 7</whatsThis>
+            <toolTip>Tag 7: Digital</toolTip>
+            <iconText>Tag 7</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_8">
+            <icon></icon>
+            <text>Tag 8: Paint</text>
+            <whatsThis>Select brush preset tag 8</whatsThis>
+            <toolTip>Tag 8: Paint</toolTip>
+            <iconText>Tag 8</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_9">
+            <icon></icon>
+            <text>Tag 9: Ink</text>
+            <whatsThis>Select brush preset tag 9</whatsThis>
+            <toolTip>Tag 9: Ink</toolTip>
+            <iconText>Tag 9</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_10">
+            <icon></icon>
+            <text>Tag 10: demo</text>
+            <whatsThis>Select brush preset tag 10</whatsThis>
+            <toolTip>Tag 10: demo</toolTip>
+            <iconText>Tag 10</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_11">
+            <icon></icon>
+            <text>Tag 11: RGBA</text>
+            <whatsThis>Select brush preset tag 11</whatsThis>
+            <toolTip>Tag 11: RGBA</toolTip>
+            <iconText>Tag 11</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_12">
+            <icon></icon>
+            <text>Tag 12: Mix Colors</text>
+            <whatsThis>Select brush preset tag 12</whatsThis>
+            <toolTip>Tag 12: Mix Colors</toolTip>
+            <iconText>Tag 12</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_13">
+            <icon></icon>
+            <text>Tag 13: WaterColor</text>
+            <whatsThis>Select brush preset tag 13</whatsThis>
+            <toolTip>Tag 13: WaterColor</toolTip>
+            <iconText>Tag 13</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_14">
+            <icon></icon>
+            <text>Tag 14: (empty)</text>
+            <whatsThis>Select brush preset tag 14</whatsThis>
+            <toolTip>Tag 14</toolTip>
+            <iconText>Tag 14</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_15">
+            <icon></icon>
+            <text>Tag 15: (empty)</text>
+            <whatsThis>Select brush preset tag 15</whatsThis>
+            <toolTip>Tag 15</toolTip>
+            <iconText>Tag 15</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_16">
+            <icon></icon>
+            <text>Tag 16: (empty)</text>
+            <whatsThis>Select brush preset tag 16</whatsThis>
+            <toolTip>Tag 16</toolTip>
+            <iconText>Tag 16</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_17">
+            <icon></icon>
+            <text>Tag 17: (empty)</text>
+            <whatsThis>Select brush preset tag 17</whatsThis>
+            <toolTip>Tag 17</toolTip>
+            <iconText>Tag 17</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_18">
+            <icon></icon>
+            <text>Tag 18: (empty)</text>
+            <whatsThis>Select brush preset tag 18</whatsThis>
+            <toolTip>Tag 18</toolTip>
+            <iconText>Tag 18</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_19">
+            <icon></icon>
+            <text>Tag 19: (empty)</text>
+            <whatsThis>Select brush preset tag 19</whatsThis>
+            <toolTip>Tag 19</toolTip>
+            <iconText>Tag 19</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_tag_20">
+            <icon></icon>
+            <text>Tag 20: (empty)</text>
+            <whatsThis>Select brush preset tag 20</whatsThis>
+            <toolTip>Tag 20</toolTip>
+            <iconText>Tag 20</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_next_brush">
+            <icon></icon>
+            <text>Select Next Brush</text>
+            <whatsThis>Select the next brush in the current tag</whatsThis>
+            <toolTip>Select Next Brush</toolTip>
+            <iconText>Next Brush</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_prev_brush">
+            <icon></icon>
+            <text>Select Previous Brush</text>
+            <whatsThis>Select the previous brush in the current tag</whatsThis>
+            <toolTip>Select Previous Brush</toolTip>
+            <iconText>Prev Brush</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+        <Action name="kritabrushselect_refresh_tags">
+            <icon></icon>
+            <text>Refresh Tag List</text>
+            <whatsThis>Refresh the list of brush tags from the database</whatsThis>
+            <toolTip>Refresh Tag List</toolTip>
+            <iconText>Refresh Tags</iconText>
+            <activationFlags>10000</activationFlags>
+            <activationConditions>0</activationConditions>
+            <shortcut></shortcut>
+            <isCheckable>false</isCheckable>
+            <statusTip></statusTip>
+        </Action>
+
+    </Actions>
+</ActionCollection>

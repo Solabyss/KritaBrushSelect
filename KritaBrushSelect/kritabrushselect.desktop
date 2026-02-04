@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=kritabrushselect
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=Krita Brush Select
+Comment=Select brush tags and navigate through brushes with keyboard shortcuts

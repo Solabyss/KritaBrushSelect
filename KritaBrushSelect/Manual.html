@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>KritaBrushSelect - マニュアル</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1, h2, h3 { color: #333; }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th { background: #f8f8f8; }
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 10px 15px;
+            margin: 15px 0;
+        }
+        .note {
+            background: #e7f3ff;
+            border-left: 4px solid #2196f3;
+            padding: 10px 15px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>KritaBrushSelect</h1>
+    <p>Kritaのブラシタグ選択とブラシ順次選択をショートカットで実現するプラグインです。</p>
+
+    <h2>機能</h2>
+    <ul>
+        <li><strong>タグ選択ショートカット</strong>: 10個のタグにショートカットを割り当て、即座に切り替え</li>
+        <li><strong>次/前のブラシ選択</strong>: 現在のタグ内でブラシを順番に選択</li>
+        <li><strong>タグ情報自動取得</strong>: KritaのデータベースからタグREADME読み込み</li>
+    </ul>
+
+    <h2>インストール方法</h2>
+    <ol>
+        <li><code>KritaBrushSelect</code>フォルダを以下にコピー:
+            <ul>
+                <li>macOS: <code>~/Library/Application Support/Krita/pykrita/</code></li>
+                <li>Windows: <code>%APPDATA%\krita\pykrita\</code></li>
+                <li>Linux: <code>~/.local/share/krita/pykrita/</code></li>
+            </ul>
+        </li>
+        <li><code>kritabrushselect.action</code>ファイルを以下にコピー:
+            <ul>
+                <li>macOS: <code>~/Library/Application Support/Krita/actions/</code></li>
+                <li>Windows: <code>%APPDATA%\krita\actions\</code></li>
+                <li>Linux: <code>~/.local/share/krita/actions/</code></li>
+            </ul>
+        </li>
+        <li>Kritaを再起動</li>
+        <li><strong>設定</strong> → <strong>Kritaを設定</strong> → <strong>Pythonプラグインマネージャ</strong>で「Krita Brush Select」を有効化</li>
+        <li>Kritaを再度再起動</li>
+    </ol>
+
+    <h2>ショートカットの設定</h2>
+    <ol>
+        <li><strong>設定</strong> → <strong>Kritaを設定</strong> → <strong>キーボードショートカット</strong>を開く</li>
+        <li>検索バーに「Krita Brush Select」と入力</li>
+        <li>各アクションにショートカットを割り当て</li>
+    </ol>
+
+    <h2>アクション一覧</h2>
+    <table>
+        <tr>
+            <th>アクション</th>
+            <th>説明</th>
+        </tr>
+        <tr>
+            <td>Select Tag 1 ~ 0</td>
+            <td>タグ1〜10を選択</td>
+        </tr>
+        <tr>
+            <td>Select Next Brush</td>
+            <td>現在のタグ内で次のブラシを選択</td>
+        </tr>
+        <tr>
+            <td>Select Previous Brush</td>
+            <td>現在のタグ内で前のブラシを選択</td>
+        </tr>
+        <tr>
+            <td>Refresh Tag List</td>
+            <td>タグ情報をデータベースから再読み込み</td>
+        </tr>
+    </table>
+
+    <h2>使い方</h2>
+    <ol>
+        <li>まず「Select Tag X」でタグを選択</li>
+        <li>「Select Next Brush」「Select Previous Brush」でブラシを切り替え</li>
+        <li>タグを変更した場合は「Refresh Tag List」で更新</li>
+    </ol>
+
+    <div class="note">
+        <strong>ヒント</strong>: TourBoxを使用する場合、ノブやダイヤルに「次のブラシ」「前のブラシ」を割り当てると便利です。
+    </div>
+
+    <div class="warning">
+        <strong>注意</strong>: タグはKritaのデータベース順で番号が割り当てられます。
+        具体的なタグ名と番号の対応は、プラグインを使用しながら確認してください。
+    </div>
+
+    <h2>トラブルシューティング</h2>
+    <h3>タグが読み込まれない</h3>
+    <ul>
+        <li>Kritaを一度終了し、再起動してください</li>
+        <li>「Refresh Tag List」アクションを実行してください</li>
+    </ul>
+
+    <h3>ショートカットが表示されない</h3>
+    <ul>
+        <li><code>.action</code>ファイルが正しい場所にあるか確認してください</li>
+        <li>Kritaを完全に終了し、再起動してください</li>
+    </ul>
+
+    <h2>ライセンス</h2>
+    <p>GPL-3.0-or-later</p>
+</body>
+</html>
